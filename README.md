@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/huzaifagani3-code/LeetCode_Submissions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/huzaifagani3-code/LeetCode_Submissions/tree/master/0055-jump-game) |
 | [0860-lemonade-change](https://github.com/huzaifagani3-code/LeetCode_Submissions/tree/master/0860-lemonade-change) |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/huzaifagani3-code/LeetCode_Submissions/tree/master/1235-maximum-profit-in-job-scheduling) |
 ## Greedy
 |  |
 | ------- |
@@ -18,4 +19,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0045-jump-game-ii](https://github.com/huzaifagani3-code/LeetCode_Submissions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/huzaifagani3-code/LeetCode_Submissions/tree/master/0055-jump-game) |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/huzaifagani3-code/LeetCode_Submissions/tree/master/1235-maximum-profit-in-job-scheduling) |
+## Binary Search
+|  |
+| ------- |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/huzaifagani3-code/LeetCode_Submissions/tree/master/1235-maximum-profit-in-job-scheduling) |
+## Sorting
+|  |
+| ------- |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/huzaifagani3-code/LeetCode_Submissions/tree/master/1235-maximum-profit-in-job-scheduling) |
 <!---LeetCode Topics End-->
