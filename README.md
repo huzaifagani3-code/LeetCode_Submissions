@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0045-jump-game-ii](https://github.com/huzaifagani3-code/LeetCode_Submissions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/huzaifagani3-code/LeetCode_Submissions/tree/master/0055-jump-game) |
+| [0435-non-overlapping-intervals](https://github.com/huzaifagani3-code/LeetCode_Submissions/tree/master/0435-non-overlapping-intervals) |
 | [0860-lemonade-change](https://github.com/huzaifagani3-code/LeetCode_Submissions/tree/master/0860-lemonade-change) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/huzaifagani3-code/LeetCode_Submissions/tree/master/1235-maximum-profit-in-job-scheduling) |
 ## Greedy
@@ -13,12 +14,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0045-jump-game-ii](https://github.com/huzaifagani3-code/LeetCode_Submissions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/huzaifagani3-code/LeetCode_Submissions/tree/master/0055-jump-game) |
+| [0435-non-overlapping-intervals](https://github.com/huzaifagani3-code/LeetCode_Submissions/tree/master/0435-non-overlapping-intervals) |
 | [0860-lemonade-change](https://github.com/huzaifagani3-code/LeetCode_Submissions/tree/master/0860-lemonade-change) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0045-jump-game-ii](https://github.com/huzaifagani3-code/LeetCode_Submissions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/huzaifagani3-code/LeetCode_Submissions/tree/master/0055-jump-game) |
+| [0435-non-overlapping-intervals](https://github.com/huzaifagani3-code/LeetCode_Submissions/tree/master/0435-non-overlapping-intervals) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/huzaifagani3-code/LeetCode_Submissions/tree/master/1235-maximum-profit-in-job-scheduling) |
 ## Binary Search
 |  |
@@ -27,5 +30,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0435-non-overlapping-intervals](https://github.com/huzaifagani3-code/LeetCode_Submissions/tree/master/0435-non-overlapping-intervals) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/huzaifagani3-code/LeetCode_Submissions/tree/master/1235-maximum-profit-in-job-scheduling) |
 <!---LeetCode Topics End-->
