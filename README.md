@@ -33,4 +33,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0435-non-overlapping-intervals](https://github.com/huzaifagani3-code/LeetCode_Submissions/tree/master/0435-non-overlapping-intervals) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/huzaifagani3-code/LeetCode_Submissions/tree/master/1235-maximum-profit-in-job-scheduling) |
+## String
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/huzaifagani3-code/LeetCode_Submissions/tree/master/0020-valid-parentheses) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/huzaifagani3-code/LeetCode_Submissions/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/huzaifagani3-code/LeetCode_Submissions/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
